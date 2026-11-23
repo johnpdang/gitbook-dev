@@ -64,6 +64,7 @@
 * [Github](github.md)
 * [Hero](hero.md)
 * [Hosting](hosting.md)
+* [Icons](icons.md)
 * [Images](images.md)
 * [Inspiration](inspiration.md)
 * [Links](links.md)
