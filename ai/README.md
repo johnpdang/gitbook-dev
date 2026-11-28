@@ -2,6 +2,7 @@
 
 |                                                                                                                                                                                                            |          |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [This Is How AI Coding Assistants Work](https://daily.dev/posts/this-is-how-ai-coding-assistants-work-xpwaedkmg)                                                                                           | 11/28/26 |
 | [15 Life-Changing Claude Tips For Developers (That Will Change How You Code)](https://daily.dev/posts/15-life-changing-claude-tips-for-developers-that-will-change-how-you-code--1w079fzcm)                | 11/22/26 |
 | [10 cybersecurity terms to prepare you for the age of AI](https://daily.dev/posts/10-cybersecurity-terms-to-prepare-you-for-the-age-of-ai-4thdx8dsy)                                                       | 11/19/26 |
 | [7 AI tools I'M BEGGING YOU to try...](https://daily.dev/posts/7-ai-tools-i-m-begging-you-to-try--yx87jescb)                                                                                               | 11/16/26 |
