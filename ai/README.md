@@ -2,6 +2,7 @@
 
 |                                                                                                                                                                                                            |          |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8?via=dailydev)     | 11/30/26 |
 | [Agents write 99% of my code. Here is what I still do.](https://newsletter.techworld-with-milan.com/p/agents-write-99-of-my-code-here-is?via=dailydev)                                                     | 11/29/26 |
 | [This Is How AI Coding Assistants Work](https://daily.dev/posts/this-is-how-ai-coding-assistants-work-xpwaedkmg)                                                                                           | 11/28/26 |
 | [15 Life-Changing Claude Tips For Developers (That Will Change How You Code)](https://daily.dev/posts/15-life-changing-claude-tips-for-developers-that-will-change-how-you-code--1w079fzcm)                | 11/22/26 |
