@@ -6,6 +6,7 @@
 * [Age gate](age-gate.md)
 * [Ai](ai/README.md)
   * [Agents](ai/agents.md)
+  * [Repos](ai/repos.md)
   * [Skills](ai/skills.md)
 * [Animation](animation.md)
 * [API](api.md)
