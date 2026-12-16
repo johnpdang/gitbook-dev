@@ -2,6 +2,7 @@
 
 |                                                                                                                                                                                                            |          |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [How Are Developers Finding Clients in an AI-Driven World?](https://daily.dev/posts/how-are-developers-finding-clients-in-an-ai-driven-world--dzbtv3a15)                                                   | 12/16/26 |
 | [Make your job hunt easier with AI!](https://daily.dev/posts/make-your-job-hunt-easier-with-ai--ny8zfkylw)                                                                                                 | 12/4/26  |
 | [All you need is $0](https://daily.dev/posts/all-you-need-is-0-pvbytqzrc)                                                                                                                                  | 12/1/26  |
 | [Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8?via=dailydev)     | 11/30/26 |
