@@ -2,6 +2,7 @@
 
 |                                                                                                                                                                                                            |          |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [Junior engineers are shipping without learning](https://leaddev.com/software-quality/junior-engineers-are-shipping-without-learning?via=dailydev)                                                         | 12/22/26 |
 | [How to make AI-built websites actually look good](https://daily.dev/posts/how-to-make-ai-built-websites-actually-look-good-tfk55xcx2)                                                                     | 12/19/26 |
 | [How Are Developers Finding Clients in an AI-Driven World?](https://daily.dev/posts/how-are-developers-finding-clients-in-an-ai-driven-world--dzbtv3a15)                                                   | 12/16/26 |
 | [Make your job hunt easier with AI!](https://daily.dev/posts/make-your-job-hunt-easier-with-ai--ny8zfkylw)                                                                                                 | 12/4/26  |
